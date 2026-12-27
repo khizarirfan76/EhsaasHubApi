@@ -20,3 +20,11 @@ Original repository: https://github.com/Git-of-Abdullah/EhsaasHubApi
 1. Click **Code > Codespaces > Create codespace on main**.
 2. In the terminal, run `bash start.sh`. It creates random local secrets, starts SQL Server in Docker, applies the migrations and runs the API.
 3. Open the forwarded port 5143 and add `/swagger` to the address.
+
+## Screenshots
+
+Taken with test data.
+
+![Swagger page listing the endpoints](screenshots/swagger.jpg)
+
+![Staff list returned from SQL Server](screenshots/staff-response.jpg)
