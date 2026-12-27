@@ -1,0 +1,12 @@
+{
+  "name": "EhsaasHub API",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:1-8.0",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "forwardPorts": [5143],
+  "portsAttributes": {
+    "5143": { "label": "EhsaasHub API", "onAutoForward": "notify" }
+  },
+  "postCreateCommand": "dotnet tool install --global dotnet-ef --version 8.0.5 && dotnet restore EhsaasHub.sln"
+}
