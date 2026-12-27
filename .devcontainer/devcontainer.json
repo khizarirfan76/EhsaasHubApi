@@ -1,6 +1,6 @@
 {
   "name": "EhsaasHub API",
-  "image": "mcr.microsoft.com/devcontainers/dotnet:1-8.0",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:2-8.0",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
